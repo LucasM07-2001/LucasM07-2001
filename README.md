@@ -14,7 +14,7 @@ Gosto de entender como as coisas funcionam e transformar isso em interfaces e si
 |---|---|---|---|
 | **Mãos à Obra** | Landing page responsiva | HTML · CSS | [Demo](https://maosaobra-pink.vercel.app) · [Código](https://github.com/LucasM07-2001/maosaobra) |
 | **Portfólio** | Meu portfólio pessoal | HTML · CSS | [Demo](https://portifolio-omega-eight-10.vercel.app) · [Código](https://github.com/LucasM07-2001/portifolio) |
-| **Projetos JS** | Exercícios e estudos de JavaScript | JavaScript · Node.js | [Código](https://github.com/LucasM07-2001/projetos) |
+| **JoeSeven 2.0** | Site institucional da JoeSeven Soluções Web | React · TypeScript · TanStack · Tailwind | [Demo](https://joeseven2-0.vercel.app) · [Código](https://github.com/LucasM07-2001/joeseven2.0) |
 
 ---
 
